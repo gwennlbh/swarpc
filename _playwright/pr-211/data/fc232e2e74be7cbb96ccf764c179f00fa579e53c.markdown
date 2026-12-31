@@ -6,7 +6,7 @@
 
 # Test info
 
-- Name: parallelization.spec.ts >> parallel computation >> using a shared worker >> completes and uses different nodes
+- Name: parallelization.spec.ts >> parallel computation >> using a dedicated worker >> completes and uses different nodes
 - Location: tests/e2e/parallelization.spec.ts:7:7
 
 # Error details
@@ -21,133 +21,110 @@ Timeout: 2000ms
 
   - paragraph:
 -   - code: /4 · 0 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 0 = 0 waiting from ?
++   - code: 4 · 0 = 0 0% from N72B
   - paragraph:
 -   - code: /4 · 1 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 1 = 0 75% from ND04
++   - code: 4 · 1 = 0 0% from NA43
   - paragraph:
 -   - code: /4 · 2 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 2 = 0 75% from N254
++   - code: 4 · 2 = 0 0% from N08B
   - paragraph:
 -   - code: /4 · 3 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 3 = 0 75% from N032
++   - code: 4 · 3 = 0 0% from N43C
   - paragraph:
 -   - code: /4 · 4 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 4 = 0 75% from N32F
++   - code: 4 · 4 = 0 0% from ND82
   - paragraph:
 -   - code: /4 · 5 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 5 = 0 75% from N6A6
++   - code: 4 · 5 = 0 0% from N0A8
   - paragraph:
 -   - code: /4 · 6 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 6 = 0 75% from N514
++   - code: 4 · 6 = 0 25% from NCD7
   - paragraph:
 -   - code: /4 · 7 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 7 = 0 75% from NAA9
++   - code: 4 · 7 = 0 0% from N81B
   - paragraph:
 -   - code: /4 · 8 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 8 = 0 75% from N7FA
++   - code: 4 · 8 = 0 0% from N5CB
   - paragraph:
 -   - code: /4 · 9 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 9 = 0 waiting from ?
++   - code: 4 · 9 = 0 0% from NA9C
   - paragraph:
 -   - code: /4 · 10 = 0 0% from (N[0-9A-F]{3}|\?)/
-+   - code: 4 · 10 = 0 75% from ND04
++   - code: 4 · 10 = 0 0% from N72B
 
 Call log:
   - Expect "toMatchAriaSnapshot" with timeout 2000ms
   - waiting for locator('#result')
-    2 × locator resolved to <div id="result">…</div>
+    3 × locator resolved to <div id="result">…</div>
       - unexpected value "- paragraph:
   - code: 4 · 0 = 0 waiting from ?
 - paragraph:
   - code: 4 · 1 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 2 = 0 0% from N254
+  - code: 4 · 2 = 0 waiting from ?
 - paragraph:
   - code: 4 · 3 = 0 waiting from ?
 - paragraph:
   - code: 4 · 4 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 5 = 0 0% from N6A6
+  - code: 4 · 5 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 6 = 0 0% from N514
+  - code: 4 · 6 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 7 = 0 0% from NAA9
+  - code: 4 · 7 = 0 waiting from ?
 - paragraph:
   - code: 4 · 8 = 0 waiting from ?
 - paragraph:
   - code: 4 · 9 = 0 waiting from ?
 - paragraph:
   - code: 4 · 10 = 0 waiting from ?"
-    2 × locator resolved to <div id="result">…</div>
-      - unexpected value "- paragraph:
-  - code: 4 · 0 = 0 waiting from ?
-- paragraph:
-  - code: 4 · 1 = 0 0% from ND04
-- paragraph:
-  - code: 4 · 2 = 0 0% from N254
-- paragraph:
-  - code: 4 · 3 = 0 0% from N032
-- paragraph:
-  - code: 4 · 4 = 0 0% from N32F
-- paragraph:
-  - code: 4 · 5 = 0 0% from N6A6
-- paragraph:
-  - code: 4 · 6 = 0 0% from N514
-- paragraph:
-  - code: 4 · 7 = 0 0% from NAA9
-- paragraph:
-  - code: 4 · 8 = 0 0% from N7FA
-- paragraph:
-  - code: 4 · 9 = 0 waiting from ?
-- paragraph:
-  - code: 4 · 10 = 0 0% from ND04"
     - locator resolved to <div id="result">…</div>
     - unexpected value "- paragraph:
   - code: 4 · 0 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 1 = 0 25% from ND04
+  - code: 4 · 1 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 2 = 0 25% from N254
+  - code: 4 · 2 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 3 = 0 25% from N032
+  - code: 4 · 3 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 4 = 0 25% from N32F
+  - code: 4 · 4 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 5 = 0 25% from N6A6
+  - code: 4 · 5 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 6 = 0 25% from N514
+  - code: 4 · 6 = 0 0% from NCD7
 - paragraph:
-  - code: 4 · 7 = 0 25% from NAA9
+  - code: 4 · 7 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 8 = 0 25% from N7FA
+  - code: 4 · 8 = 0 waiting from ?
 - paragraph:
   - code: 4 · 9 = 0 waiting from ?
 - paragraph:
-  - code: 4 · 10 = 0 25% from ND04"
+  - code: 4 · 10 = 0 waiting from ?"
     - locator resolved to <div id="result">…</div>
     - unexpected value "- paragraph:
-  - code: 4 · 0 = 0 waiting from ?
+  - code: 4 · 0 = 0 0% from N72B
 - paragraph:
-  - code: 4 · 1 = 0 75% from ND04
+  - code: 4 · 1 = 0 0% from NA43
 - paragraph:
-  - code: 4 · 2 = 0 75% from N254
+  - code: 4 · 2 = 0 0% from N08B
 - paragraph:
-  - code: 4 · 3 = 0 75% from N032
+  - code: 4 · 3 = 0 0% from N43C
 - paragraph:
-  - code: 4 · 4 = 0 75% from N32F
+  - code: 4 · 4 = 0 0% from ND82
 - paragraph:
-  - code: 4 · 5 = 0 75% from N6A6
+  - code: 4 · 5 = 0 0% from N0A8
 - paragraph:
-  - code: 4 · 6 = 0 75% from N514
+  - code: 4 · 6 = 0 25% from NCD7
 - paragraph:
-  - code: 4 · 7 = 0 75% from NAA9
+  - code: 4 · 7 = 0 0% from N81B
 - paragraph:
-  - code: 4 · 8 = 0 75% from N7FA
+  - code: 4 · 8 = 0 0% from N5CB
 - paragraph:
-  - code: 4 · 9 = 0 waiting from ?
+  - code: 4 · 9 = 0 0% from NA9C
 - paragraph:
-  - code: 4 · 10 = 0 75% from ND04"
+  - code: 4 · 10 = 0 0% from N72B"
 
 ```
 
@@ -161,47 +138,47 @@ Call log:
     - paragraph [ref=e6]:
       - code [ref=e7]:
         - text: 4 · 0 = 0
-        - text: waiting from ?
+        - text: 50% from N72B
     - paragraph [ref=e8]:
       - code [ref=e9]:
         - text: 4 · 1 = 0
-        - text: 75% from ND04
+        - text: 50% from NA43
     - paragraph [ref=e10]:
       - code [ref=e11]:
-        - text: 4 · 2 = 8
-        - text: 100% from N254
+        - text: 4 · 2 = 0
+        - text: 50% from N08B
     - paragraph [ref=e12]:
       - code [ref=e13]:
         - text: 4 · 3 = 0
-        - text: 75% from N032
+        - text: 50% from N43C
     - paragraph [ref=e14]:
       - code [ref=e15]:
         - text: 4 · 4 = 0
-        - text: 75% from N32F
+        - text: 50% from ND82
     - paragraph [ref=e16]:
       - code [ref=e17]:
-        - text: 4 · 5 = 20
-        - text: 100% from N6A6
+        - text: 4 · 5 = 0
+        - text: 50% from N0A8
     - paragraph [ref=e18]:
       - code [ref=e19]:
         - text: 4 · 6 = 0
-        - text: 75% from N514
+        - text: 75% from NCD7
     - paragraph [ref=e20]:
       - code [ref=e21]:
-        - text: 4 · 7 = 28
-        - text: 100% from NAA9
+        - text: 4 · 7 = 0
+        - text: 50% from N81B
     - paragraph [ref=e22]:
       - code [ref=e23]:
         - text: 4 · 8 = 0
-        - text: 75% from N7FA
+        - text: 50% from N5CB
     - paragraph [ref=e24]:
       - code [ref=e25]:
         - text: 4 · 9 = 0
-        - text: waiting from ?
+        - text: 50% from NA9C
     - paragraph [ref=e26]:
       - code [ref=e27]:
         - text: 4 · 10 = 0
-        - text: 75% from ND04
+        - text: 50% from N72B
 ```
 
 # Test source
